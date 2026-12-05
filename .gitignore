@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+coverage/
+npm-debug.log*
+
+firmware/robot_arm/secrets.h
